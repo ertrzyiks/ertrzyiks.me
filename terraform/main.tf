@@ -219,6 +219,20 @@ resource "dokku_app" "kuga" {
   domains = ["kuga.ertrzyiks.me"]
 }
 
+# Chronicles app: read-only public site of a personal history research catalog. Code lives in a
+# separate private repo, deployed with `git push dokku main` (Dockerfile build, static nginx).
+resource "dokku_app" "chronicles" {
+  app_name = "chronicles"
+
+  domains = ["chronicles.ertrzyiks.me"]
+}
+
+# Created by hand for its first deploy, before this config existed; adopt it instead of recreating.
+import {
+  to = dokku_app.chronicles
+  id = "chronicles"
+}
+
 # kstatus app (manually managed status page)
 resource "dokku_app" "kstatus" {
   app_name = "kstatus"
