@@ -54,6 +54,26 @@ resource "checkly_check" "home" {
   EOT
 }
 
+resource "checkly_check" "chronicles" {
+  name                      = "chronicles"
+  type                      = "BROWSER"
+  activated                 = true
+  frequency                 = 720
+  use_global_alert_settings = true
+  group_id                  = checkly_check_group.uptime.id
+  tags                      = ["uptime", "chronicles"]
+  runtime_id                = "2026.04"
+
+  script = <<-EOT
+    const { expect, test } = require('@playwright/test')
+
+    test('chronicles homepage loads', async ({ page }) => {
+      const response = await page.goto('https://chronicles.ertrzyiks.me/')
+      expect(response.status()).toBe(200)
+    })
+  EOT
+}
+
 # task-manager's only unauthenticated route: GET /health, added specifically for liveness checks
 # like this one (see apps/task-manager/src/app.ts) — every other route sits behind the
 # bearer-auth hook (isValidBearerToken), which previously left no unauthenticated route to hit;
