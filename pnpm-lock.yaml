@@ -142,16 +142,16 @@ importers:
     dependencies:
       '@bull-board/api':
         specifier: 9.14.0
-        version: 9.14.0(@bull-board/ui@9.14.0(bullmq@6.7.10(ioredis@6.1.0))(typescript@5.9.3))(bullmq@6.7.10(ioredis@6.1.0))(typescript@5.9.3)
+        version: 9.14.0(@bull-board/ui@9.14.0(bullmq@6.7.10(ioredis@6.1.1))(typescript@5.9.3))(bullmq@6.7.10(ioredis@6.1.1))(typescript@5.9.3)
       '@bull-board/fastify':
         specifier: 9.14.0
-        version: 9.14.0(bullmq@6.7.10(ioredis@6.1.0))(typescript@5.9.3)
+        version: 9.14.0(bullmq@6.7.10(ioredis@6.1.1))(typescript@5.9.3)
       '@sentry/node':
         specifier: 10.78.0
         version: 10.78.0(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))
       bullmq:
         specifier: 6.7.10
-        version: 6.7.10(ioredis@6.1.0)
+        version: 6.7.10(ioredis@6.1.1)
       dotenv:
         specifier: 17.4.2
         version: 17.4.2
@@ -165,8 +165,8 @@ importers:
         specifier: 174.0.1
         version: 174.0.1
       ioredis:
-        specifier: 6.1.0
-        version: 6.1.0
+        specifier: 6.1.1
+        version: 6.1.1
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -2321,8 +2321,8 @@ packages:
   inline-style-parser@0.2.7:
     resolution: {integrity: sha512-Nb2ctOyNR8DqQoR0OwRG95uNWIC0C1lCgf5Naz5H6Ji72KZ8OcFZLz2P5sNgwlyoJ8Yif11oMuYs5pBQa86csA==}
 
-  ioredis@6.1.0:
-    resolution: {integrity: sha512-0ooWUoxEiWEcCA0FFBsmCnYHnjiFgWPQwA144NxpQzLIVkW20JUjAoKtMg+7spFn+6OAI68XwpcLcGKW5xe4UA==}
+  ioredis@6.1.1:
+    resolution: {integrity: sha512-aLLXoW/hhTysX3B2DFhVRZSaJ2J58xWDh7Z96Eyvph8sYQI7TBTzQ2emR7dqdHO+2+JpfVJut5zaXHYFJQRhVQ==}
     engines: {node: '>=20.0.0'}
 
   ipaddr.js@2.5.0:
@@ -4048,20 +4048,20 @@ snapshots:
   '@bruits/satteri-win32-x64-msvc@0.11.7':
     optional: true
 
-  '@bull-board/api@9.14.0(@bull-board/ui@9.14.0(bullmq@6.7.10(ioredis@6.1.0))(typescript@5.9.3))(bullmq@6.7.10(ioredis@6.1.0))(typescript@5.9.3)':
+  '@bull-board/api@9.14.0(@bull-board/ui@9.14.0(bullmq@6.7.10(ioredis@6.1.1))(typescript@5.9.3))(bullmq@6.7.10(ioredis@6.1.1))(typescript@5.9.3)':
     dependencies:
-      '@bull-board/ui': 9.14.0(bullmq@6.7.10(ioredis@6.1.0))(typescript@5.9.3)
+      '@bull-board/ui': 9.14.0(bullmq@6.7.10(ioredis@6.1.1))(typescript@5.9.3)
       redis-info: 3.1.0
       valibot: 1.5.0(typescript@5.9.3)
     optionalDependencies:
-      bullmq: 6.7.10(ioredis@6.1.0)
+      bullmq: 6.7.10(ioredis@6.1.1)
     transitivePeerDependencies:
       - typescript
 
-  '@bull-board/fastify@9.14.0(bullmq@6.7.10(ioredis@6.1.0))(typescript@5.9.3)':
+  '@bull-board/fastify@9.14.0(bullmq@6.7.10(ioredis@6.1.1))(typescript@5.9.3)':
     dependencies:
-      '@bull-board/api': 9.14.0(@bull-board/ui@9.14.0(bullmq@6.7.10(ioredis@6.1.0))(typescript@5.9.3))(bullmq@6.7.10(ioredis@6.1.0))(typescript@5.9.3)
-      '@bull-board/ui': 9.14.0(bullmq@6.7.10(ioredis@6.1.0))(typescript@5.9.3)
+      '@bull-board/api': 9.14.0(@bull-board/ui@9.14.0(bullmq@6.7.10(ioredis@6.1.1))(typescript@5.9.3))(bullmq@6.7.10(ioredis@6.1.1))(typescript@5.9.3)
+      '@bull-board/ui': 9.14.0(bullmq@6.7.10(ioredis@6.1.1))(typescript@5.9.3)
       '@fastify/static': 10.1.12
       '@fastify/view': 12.0.1
       ejs: 6.0.1
@@ -4070,9 +4070,9 @@ snapshots:
       - bullmq
       - typescript
 
-  '@bull-board/ui@9.14.0(bullmq@6.7.10(ioredis@6.1.0))(typescript@5.9.3)':
+  '@bull-board/ui@9.14.0(bullmq@6.7.10(ioredis@6.1.1))(typescript@5.9.3)':
     dependencies:
-      '@bull-board/api': 9.14.0(@bull-board/ui@9.14.0(bullmq@6.7.10(ioredis@6.1.0))(typescript@5.9.3))(bullmq@6.7.10(ioredis@6.1.0))(typescript@5.9.3)
+      '@bull-board/api': 9.14.0(@bull-board/ui@9.14.0(bullmq@6.7.10(ioredis@6.1.1))(typescript@5.9.3))(bullmq@6.7.10(ioredis@6.1.1))(typescript@5.9.3)
     transitivePeerDependencies:
       - bull
       - bullmq
@@ -5196,7 +5196,7 @@ snapshots:
 
   buffer-equal-constant-time@1.0.1: {}
 
-  bullmq@6.7.10(ioredis@6.1.0):
+  bullmq@6.7.10(ioredis@6.1.1):
     dependencies:
       cron-parser: 5.10.6
       msgpackr: 2.1.4
@@ -5204,7 +5204,7 @@ snapshots:
       semver: 7.8.6
       tslib: 2.9.1
     optionalDependencies:
-      ioredis: 6.1.0
+      ioredis: 6.1.1
 
   call-bind-apply-helpers@1.0.2:
     dependencies:
@@ -5915,7 +5915,7 @@ snapshots:
 
   inline-style-parser@0.2.7: {}
 
-  ioredis@6.1.0:
+  ioredis@6.1.1:
     dependencies:
       '@ioredis/commands': 2.4.0
       debug: 4.4.3
